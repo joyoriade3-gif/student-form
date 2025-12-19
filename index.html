@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <form action="index.php" method="post">
+        <fieldset>
+         <div class="personal-details">
+            <strong>Personal Detail</strong>
+            <!-- ... rest of your content ... -->
+            <div class="FN">
+                Full name
+                <input required type="text">
+            </div>
+            <div class="DB">
+                Date of Birth
+                <input required type="date" name="" id="">
+            </div>
+            <div class="PB">
+                Place of Birth
+                <input required type="text" name="" id="">
+            </div>
+            <div class="nationality">
+                Nationality
+                <input required type="text">
+            </div>
+            <div class="SO">
+                State of Origin
+                <input required type="text">
+            </div>
+            <div class="LGA">
+                Local Government Area
+                <input  required type="text">
+            </div>
+            <div class="address">
+                Address
+                <input required type="text">
+            </div>
+            <div class="PH">
+                Phone Number
+                <input required type="number">
+            </div>
+            <div class="EM">
+                Email Addres
+                <input required type="email" name="" id="">
+            </div>
+        </div>
+        <div class="form-section">
+            <strong>Academic Background</strong>
+                <div class="form-group">
+                    <label for="previous-school">Previous school attended</label>
+                    <input required type="text" id="previous-school" name="previous-school">
+                </div>
+            <div class="form-container">
+                 <div class="question-group">
+                    <span class="question-title">
+                        Type of previous school
+                    </span>
+                        <div class="options-wrapper">
+                            <!-- Private Option -->
+                            <input required type="radio" id="private" name="school_type" value="private">
+                            <label for="private" class="custom-radio">Private</label>
+                            <!-- Public Option -->
+                            <input required type="radio" id="public" name="school_type" value="public">
+                            <label for="public" class="custom-radio">Public</label>
+                        </div>
+                </div>
+            </div>
+            <div class="DG">
+                Date Graduation
+                <input required type="date" name="" id="">
+            </div>
+            <div class="AQ">
+                <label for="academic-qualification-select">
+                    Academic Qualification:
+                </label>
+                <select id="academic-qualification-select" name="academic_qualification">
+                    <!-- Group 1: O-Level Options -->
+                    <optgroup label="O-Level Options">
+                        <option value="">--Select your qualification--</option>
+                        <option value="WAEC">WAEC (SSCE/WASSCE)</option>
+                        <option value="NECO">NECO (SSCE)</option>
+                        <option value="GCE">GCE O-Level</option>
+                        <option value="NABTEB_O">NABTEB O-Level</option>
+                    </optgroup>
+                    <!-- Group 2: Post-Secondary Options -->
+                    <optgroup label="Post-Secondary Options">
+                        <option value="OND">OND (Ordinary National Diploma)</option>
+                        <option value="NCE">NCE (Nigeria Certificate in Education)</option>
+                        <option value="HND">HND (Higher National Diploma)</option>
+                        <option value="BSc">BSc / BA / B.Tech (Bachelor's Degree)</option>
+                        <option value="MSc">MSc / MA (Master's Degree)</option>
+                        <option value="PhD">PhD (Doctor of Philosophy)</option>
+                        <option value="PGD">PGD (Postgraduate Diploma)</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div class="GS">
+                Grades/Score 
+                <input required type="text" name="" id="">
+            </div>
+            <div class="PCS">
+                Previous course of study
+                <input required type="text">
+            </div>
+        </div>
+        <div class="course-selection">
+            <div class="course-list">
+                <label for="courses">
+                    <select name="course" id="courses">
+                        <option value="">--Select a Course--</option>
+                            <!-- University Courses -->
+                            <optgroup label="University Courses (B.Sc, B.Eng, BA, LLB, MBBS, etc)">
+                            <option value="Accounting">Accounting</option>
+                            <option value="Agricultural Economics">Agricultural Economics</option>
+                            <option value="Agricultural Engineering">Agricultural Engineering</option>
+                            <option value="Anatomy">Anatomy</option>
+                            <option value="Architecture">Architecture</option>
+                            <option value="Artificial Intelligence">Artificial Intelligence</option>
+                            <option value="Biochemistry">Biochemistry</option>
+                            <option value="Business Administration">Business Administration</option>
+                            <option value="Chemical Engineering">Chemical Engineering</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Economics">Economics</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Estate Management">Estate Management</option>
+                            <option value="Geology">Geology</option>
+                            <option value="Law">Law</option>
+                            <option value="Mass Communication">Mass Communication</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Medicine and Surgery">Medicine and Surgery</option>
+                            <option value="Nursing Sciences">Nursing Sciences</option>
+                            <option value="Pharmacy">Pharmacy</option>
+                            <option value="Physics and Astronomy">Physics and Astronomy</option>
+                            <option value="Political Science">Political Science</option>
+                            <option value="Quantity Surveying">Quantity Surveying</option>
+                            <option value="Sociology">Sociology</option>
+                            <option value="Statistics">Statistics</option>
+                            <option value="Urban and Regional Planning">Urban and Regional Planning</option>
+                            <!-- Add more university courses as needed -->
+                        </optgroup> 
+                        <!-- Polytechnic Courses -->
+                        <optgroup label="Polytechnic Courses (ND/HND)">
+                           <option value="Accountancy (ND/HND)">Accountancy</option>
+                            <option value="Agricultural Technology (ND/HND)">Agricultural Technology</option>
+                            <option value="Architectural Technology (ND/HND)">Architectural Technology</option>
+                            <option value="Business Administration (ND/HND)">Business Administration & Management</option>
+                            <option value="Civil Engineering (ND/HND)">Civil Engineering Technology</option>
+                            <option value="Computer Science (ND/HND)">Computer Science</option>
+                            <option value="Electrical Engineering (ND/HND)">Electrical/Electronic Engineering</option>
+                            <option value="Food Technology (ND/HND)">Food Technology</option>
+                            <option value="Mass Communication (ND)">Mass Communication</option>
+                            <option value="Science Laboratory Technology (ND/HND)">Science Laboratory Technology</option>
+                            <!-- Add more polytechnic courses as needed -->
+                        </optgroup>
+                    </select>
+                </label>
+            </div>
+            <div class="AC">
+                Alternative course
+                    <label for="degrees">
+                        <select name="" id="">
+                            <option value="High school diploma">High school diplomaa's</option>
+                            <option value="bachelor">Bachelor's</option>
+                            <option value="master">Master's</option>
+                            <option value="phd">PhD</option>
+                            <option value="certificate">Certificate's</option>
+                            <option value="diploma">Diploma</option>
+                        </select>
+                    </label>
+            </div>
+            <div class="F">
+                Faculty
+                    <label for="degrees">
+                        <select name="faculty" id="faculty">
+                            <option value="">--Select Faculty--</option>
+                            <option value="Agriculture">Agriculture</option>
+                            <option value="Arts/Humanities">Arts/Humanities</option>
+                            <option value="Basic Medical Sciences">Basic Medical Sciences</option>
+                            <option value="Clinical Sciences">Clinical Sciences</option>
+                            <option value="Dentistry">Dentistry</option>
+                            <option value="Education">Education</option>                                <option value="Engineering/Technology">Engineering/Technology</option>
+                            <option value="Environmental Sciences">Environmental Sciences</option>
+                            <option value="Law">Law</option>
+                            <option value="Management Sciences/Administration">Management Sciences/Administration</option>
+                            <option value="Pharmacy">Pharmacy</option>
+                            <option value="Science/Physical and Earth Sciences">Science/Physical and Earth Sciences</option>
+                            <option value="Social Sciences">Social Sciences</option>
+                            <option value="Veterinary Medicine">Veterinary Medicine</option>
+                            <option value="Allied Health Sciences">Allied Health Sciences</option>
+                            <option value="Communication And Media Studies">Communication And Media Studies</option>
+                            <option value="Computing and Informatics">Computing and Informatics</option>
+                            <option value="Life Sciences">Life Sciences</option>
+                        </select>
+                    </label>
+            </div>
+            <div class="CLP">
+                Campus or location preference
+                    <form action="/submit_form" method="post">
+                        <p>
+                            Please select your preferred campus location:
+                        </p>
+                        <input type="radio" id="campus_north" name="campus_preference" value="north">
+                        <label for="campus_north">North Campus</label><br>
+                        <input type="radio" id="campus_south" name="campus_preference" value="south">
+                        <label for="campus_south">South Campus</label><br>
+                        <input type="radio" id="campus_online" name="campus_preference" value="online">
+                        <label for="campus_online">Online Only</label><br><br>
+                    </form>
+            </div>
+        </div>
+        <div class="Parent/guidiance-infomation">
+            <div class="GN">
+                Parent/Guardian's Name
+                <input required type="text">
+            </div>
+            <div class="GPN">
+                Guardian's Phone Number
+                <input required type="number">
+            </div>
+            <div class="GA">
+                Guardian's Address
+                <input required type="text">
+            </div>
+            <div class="GO">
+                Guardian's Occupation
+                <input required type="text">
+            </div>
+            <div class="GEA">
+                Guardian's Email Address
+                <input required type="email">
+            </div>
+        </div>
+        <div class="medication-information">
+            <div class="AMC">
+                Any Medical Condition
+                <input required type="text">
+            </div>
+            <div class="PSH">
+                Previous surgeries or hospitalizations
+                <input required type="text">
+            </div>
+            <div class="IR">
+                Immunization Records
+                <input required type="text">
+            </div>
+            <div class="DS">
+                Disability Status
+                <input required type="text">
+            </div>
+        </div>
+        <div class="other-information">
+            <div class="HDYHAS">
+                How did you hear about us?
+                <input required type="text">
+            </div>
+            <div class="HYASB">
+                Have you applied to this school before
+                <input required type="radio" name="applied_before" id="applied_yes" value="yes">
+                <label for="applied_yes">Yes</label>
+                <input required type="radio" name="applied_before" id="applied_no" value="no">
+                <label for="applied_no">No</label>
+            </div>
+            <div class="DYHASRAS">
+                Do you have any relatives associated with this school?
+                <input required type="text">
+            </div>
+            <div class="AYAFSFR">
+                Are you applying for a scholarship/funding aid?
+                <input required type="text">
+            </div>
+            <div class="DYHASGT">
+                Do you have any special gift/talent?
+                <input required type="text">
+            </div>
+        </div>
+        <div class="supporting-document">
+            <div class="BC">
+                Birth Certificate
+                <input required type="file" name="" id="">
+            </div>
+            <div class="TT">
+                Testimonial/Transcript
+                <input  required type="file" name="" id="">
+            </div>
+            <div class="CLG">
+                Certificate of Local Government
+                <input required type="file" name="" id="">
+            </div>
+            <div class="MC">
+                Medical Certificate
+                <input required type="file" name="" id="">
+            </div>
+            <div class="PP">
+                Passport  Photograph
+                <input required type="file" name="" id="">
+            </div>
+            <div class="POP">
+                Proof of Payment
+                <input required type="file" name="" id="">
+            </div>
+        </div>
+        <input type="submit" class="button-link">
+    </fieldset>
+    </form>
+</body>
+</html>
